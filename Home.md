@@ -1,3 +1,3 @@
 Welcome to the Evaluating-IoT-devices wiki!
 
-This is a ongoing project/Bachelor's thesis on a framework that we are hoping will help people and organizations to test the security of different IoT units, especially regarding GDPR
+This is a ongoing project/Bachelor's thesis on a framework that we are hoping will help people and organizations to test the security of different IoT units, especially regarding GDPR. The project had been divided into different parts, one regarding the actual framework, the tools we used and methodology. The other part is about devices that we have tested using the framework
